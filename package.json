@@ -1,0 +1,24 @@
+{
+  "name": "teste1-qa",
+  "version": "1.0.0",
+  "description": "Automação WEB Cypress (JS)",
+  "main": "index.js",
+  "scripts": {
+    "cypress: open": "cypress open",
+    "cypress: run": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adilsonbagli/teste1-qa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/adilsonbagli/teste1-qa/issues"
+  },
+  "homepage": "https://github.com/adilsonbagli/teste1-qa#readme",
+  "devDependencies": {
+    "cypress": "^15.2.0"
+  }
+}
